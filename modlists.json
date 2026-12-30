@@ -22,7 +22,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/erdtreefaithful/stillinskyrim/main/assets/mainlogo-wj.webp",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/171497?tab=description",
-      "download": "https://authored-files.wabbajack.org/StillinSkyrimRevision30.wabbajack_14835a8f-258d-4b62-b8c8-02ec449b049f",
+      "download": "https://authored-files.wabbajack.org/StillinSkyrimRevision31.wabbajack_abd1b787-db5e-4a37-a8d0-e389d66d68ed",
       "machineURL": "StillInSkyrim",
       "discordURL": "https://www.nexusmods.com/skyrimspecialedition/mods/171497?tab=posts",
       "websiteURL": "",
@@ -34,17 +34,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "Jk3FnV3c6yI=",
-      "Size": 291753785,
-      "NumberOfArchives": 777,
-      "SizeOfArchives": 89073876606,
-      "NumberOfInstalledFiles": 101666,
-      "SizeOfInstalledFiles": 102092636644,
-      "TotalSize": 191166513250
+      "Hash": "K4/mmF91K80=",
+      "Size": 265256450,
+      "NumberOfArchives": 778,
+      "SizeOfArchives": 89005909743,
+      "NumberOfInstalledFiles": 101491,
+      "SizeOfInstalledFiles": 101779626748,
+      "TotalSize": 190785536491
     },
-    "version": "30.0",
+    "version": "31.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-31T23:46:40.4505949Z",
+    "dateUpdated": "2026-12-30T05:15:28.7216813Z",
     "repositoryName": ""
   }
 ]
